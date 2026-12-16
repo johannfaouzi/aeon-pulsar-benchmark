@@ -1,0 +1,5 @@
+line-length = 88
+extend-exclude = ["external"]
+
+[lint]
+select = ["E", "F", "I", "W"]

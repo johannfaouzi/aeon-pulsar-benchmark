@@ -1,0 +1,42 @@
+{
+  "experiment": "scaling",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:11:29) [Clang 20.1.8 ]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm",
+  "cpu_count": 8,
+  "packages": {
+    "aeon": "1.7.0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "numba": "0.68.1",
+    "pandas": "3.0.5",
+    "statsmodels": "0.15.0",
+    "pyfftw": null,
+    "aeon_source": "https://github.com/johannfaouzi/aeon.git",
+    "aeon_commit": "ec698da7e131e7e1d0c5e7722c248a132b79fd4f",
+    "pulsar_original_commit": "ca06b4c1077ba261f94e0801433876894058bf9c"
+  },
+  "arguments": {
+    "experiment": "scaling",
+    "variants": [
+      "original",
+      "exact",
+      "histogram"
+    ],
+    "n_jobs": 1,
+    "results_dir": "results",
+    "n_cases": [
+      100,
+      500,
+      1000
+    ],
+    "n_timepoints": [
+      100,
+      250,
+      500,
+      1000,
+      2000
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+# aeon from the branch of the pull request, pinned to a commit.
+# Update the commit if the branch changes, or use an aeon release once merged.
+aeon @ git+https://github.com/johannfaouzi/aeon.git@ec698da7e131e7e1d0c5e7722c248a132b79fd4f
+joblib==1.6.0
+llvmlite==0.50.0
+matplotlib==3.11.2
+numba==0.68.1
+numpy==2.5.3
+pandas==3.0.5
+pytest==9.1.1
+scikit-learn==1.9.1
+scipy==1.18.1
+statsmodels==0.15.0
+tabulate==0.10.0
