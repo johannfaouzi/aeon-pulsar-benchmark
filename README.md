@@ -55,7 +55,7 @@ The datasets are downloaded by aeon from the UCR/UEA archive on first use. The o
 
 The reported run is `make full`: 25 UCR datasets × 10 resamples × 3 variants, and the scaling experiment, on a MacBook Air (Apple silicon, 8 cores, macOS, Python 3.13.9), with aeon at commit `ec698da7` and the original at commit `ca06b4c`. The full analysis, with every table, is in [`analysis/REPORT.md`](analysis/REPORT.md), and the per-dataset means in [`analysis/per_dataset_summary.csv`](analysis/per_dataset_summary.csv).
 
-**In short:** the three implementations are equally accurate. The histogram variant is faster than the original on every dataset; the exact variant is slower, and more so for long series. Exact quantiles cost run time and gain no accuracy, so `quantile_method="histogram"` should be the default.
+**In short:** the three implementations are equally accurate. The histogram variant is faster than the original on every dataset; the exact variant is slower, and more so for long series. Exact quantiles cost run time and gain no accuracy, so the pull request keeps only the histogram method: the `quantile_method` parameter, which exists at commit `ec698da7` for this comparison, has been removed since.
 
 ### Accuracy
 
